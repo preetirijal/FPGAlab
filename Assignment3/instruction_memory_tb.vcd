@@ -1,0 +1,50 @@
+$date
+	Tue Jul 14 23:43:39 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module instruction_memory_tb $end
+$var wire 16 ! inst [15:0] $end
+$var reg 8 " addr [7:0] $end
+$scope module uut $end
+$var wire 8 # addr [7:0] $end
+$var wire 16 $ inst [15:0] $end
+$scope begin $ivl_for_loop0 $end
+$var integer 32 % i [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b100000000 %
+b100000100000101 $
+b0 #
+b0 "
+b100000100000101 !
+$end
+#20000
+b100001000000011 !
+b100001000000011 $
+b1 "
+b1 #
+#40000
+b11001010000 !
+b11001010000 $
+b10 "
+b10 #
+#60000
+b1100001010000 !
+b1100001010000 $
+b11 "
+b11 #
+#80000
+b0 !
+b0 $
+b100 "
+b100 #
+#100000

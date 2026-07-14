@@ -1,0 +1,88 @@
+$date
+	Tue Jul 14 23:37:52 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module register_file_tb $end
+$var wire 8 ! reg_out2 [7:0] $end
+$var wire 8 " reg_out1 [7:0] $end
+$var reg 1 # clk $end
+$var reg 3 $ read_reg1 [2:0] $end
+$var reg 3 % read_reg2 [2:0] $end
+$var reg 1 & rst $end
+$var reg 8 ' write_data [7:0] $end
+$var reg 1 ( write_enable $end
+$var reg 3 ) write_reg [2:0] $end
+$scope module uut $end
+$var wire 1 # clk $end
+$var wire 3 * read_reg1 [2:0] $end
+$var wire 3 + read_reg2 [2:0] $end
+$var wire 8 , reg_out1 [7:0] $end
+$var wire 8 - reg_out2 [7:0] $end
+$var wire 1 & rst $end
+$var wire 8 . write_data [7:0] $end
+$var wire 1 ( write_enable $end
+$var wire 3 / write_reg [2:0] $end
+$var integer 32 0 i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#25000
+$dumpvars
+b1000 0
+b0 /
+b0 .
+b0 -
+b0 ,
+b0 +
+b0 *
+b0 )
+0(
+b0 '
+0&
+b0 %
+b0 $
+0#
+b0 "
+b0 !
+$end
+#30000
+1(
+b10100101 '
+b10100101 .
+b1 )
+b1 /
+1#
+#40000
+0#
+#50000
+b1011010 '
+b1011010 .
+b10 )
+b10 /
+1#
+#60000
+0#
+#70000
+b1011010 !
+b1011010 -
+b10 %
+b10 +
+b10100101 "
+b10100101 ,
+b1 $
+b1 *
+0(
+1#
+#80000
+0#
+#90000
+1#
+#100000
+0#
+#110000
+1#
